@@ -1,1 +1,28 @@
-IyBVbmRlciAxMCBNaW51dGUgTW9uZXkg4oCUIFdlYnNpdGUKClRoZSB3ZWJzaXRlIGZvciB0aGUgKipVbmRlciAxMCBNaW51dGUgTW9uZXkqKiBZb3VUdWJlIGNoYW5uZWwKKFt5b3V0dWJlLmNvbS9AVW5kZXIxME1pbnV0ZU1vbmV5XShodHRwczovL3lvdXR1YmUuY29tL0BVbmRlcjEwTWludXRlTW9uZXkpKS4KCiMjIFN0cnVjdHVyZQoKVGhpcyBpcyBhIHBsYWluIHN0YXRpYyBzaXRlIOKAlCBubyBidWlsZCBzdGVwLCBubyBzZXJ2ZXIsIG5vIGRlcGVuZGVuY2llcyB0byBpbnN0YWxsOgoKLSBgaW5kZXguaHRtbGAg4oCUIHRoZSBlbnRpcmUgcGFnZSAoSFRNTCwgQ1NTLCBhbmQgSlMgaW4gb25lIGZpbGUpCi0gYGFzc2V0cy9waWctaGVyby53ZWJwYCDigJQgY2hhbm5lbCBtYXNjb3QgYXJ0Ci0gYGFzc2V0cy9raXQtc3ByZWFkLndlYnBgIOKAlCBTeXN0ZW1zIEtpdCBpbGx1c3RyYXRpb24KLSBgYXNzZXRzLzEwLW1pbnV0ZS1tb25leS1yZXNldC5wZGZgIOKAlCB0aGUgZnJlZSBsZWFkIG1hZ25ldCwgbGlua2VkIGFzIGEgZG93bmxvYWQKCkFsbCBwYXRocyBhcmUgcmVsYXRpdmUsIHNvIHRoZSBzaXRlIHdvcmtzIGZyb20gYW55IGZvbGRlciBvciBzdWJwYXRoLgoKIyMgUHVibGlzaCB3aXRoIEdpdEh1YiBQYWdlcwoKMS4gQ3JlYXRlIGEgR2l0SHViIHJlcG9zaXRvcnkgYW5kIHB1c2ggdGhpcyBmb2xkZXIncyBjb250ZW50cyB0byBpdAogICAoYGluZGV4Lmh0bWxgIGFuZCBgYXNzZXRzL2AgbXVzdCBzaXQgYXQgdGhlIHJlcG9zaXRvcnkgcm9vdCkuCjIuIEluIHRoZSByZXBvLCBnbyB0byAqKlNldHRpbmdzIOKGkiBQYWdlcyoqLgozLiBVbmRlciAqKkJ1aWxkIGFuZCBkZXBsb3ltZW50KiosIHNldCAqKlNvdXJjZSoqIHRvICpEZXBsb3kgZnJvbSBhIGJyYW5jaCosCiAgIHBpY2sgeW91ciBtYWluIGJyYW5jaCBhbmQgdGhlIGAvIChyb290KWAgZm9sZGVyLCBhbmQgc2F2ZS4KNC4gR2l0SHViIFBhZ2VzIHdpbGwgYnVpbGQgYW5kIHB1Ymxpc2ggdGhlIHNpdGUgYXMtaXMg4oCUIHRoZXJlIGlzIG5vdGhpbmcgdG8KICAgY29tcGlsZS4gVGhlIGxpdmUgVVJMIGFwcGVhcnMgb24gdGhlIHNhbWUgUGFnZXMgc2V0dGluZ3Mgc2NyZWVuLgoKVG8gdXBkYXRlIHRoZSBzaXRlLCBlZGl0IGBpbmRleC5odG1sYCAob3IgcmVwbGFjZSBhIGZpbGUgaW4gYGFzc2V0cy9gKSwKY29tbWl0LCBhbmQgcHVzaCDigJQgUGFnZXMgcmVwdWJsaXNoZXMgYXV0b21hdGljYWxseS4K
+# Under 10 Minute Money — Website
+
+The website for the **Under 10 Minute Money** YouTube channel
+([youtube.com/@Under10MinuteMoney](https://youtube.com/@Under10MinuteMoney)).
+
+## Structure
+
+This is a plain static site — no build step, no server, no dependencies to install:
+
+- `index.html` — the entire page (HTML, CSS, and JS in one file)
+- `assets/pig-hero.webp` — channel mascot art
+- `assets/kit-spread.webp` — Systems Kit illustration
+- `assets/10-minute-money-reset.pdf` — the free lead magnet, linked as a download
+
+All paths are relative, so the site works from any folder or subpath.
+
+## Publish with GitHub Pages
+
+1. Create a GitHub repository and push this folder's contents to it
+   (`index.html` and `assets/` must sit at the repository root).
+2. In the repo, go to **Settings → Pages**.
+3. Under **Build and deployment**, set **Source** to *Deploy from a branch*,
+   pick your main branch and the `/ (root)` folder, and save.
+4. GitHub Pages will build and publish the site as-is — there is nothing to
+   compile. The live URL appears on the same Pages settings screen.
+
+To update the site, edit `index.html` (or replace a file in `assets/`),
+commit, and push — Pages republishes automatically.
